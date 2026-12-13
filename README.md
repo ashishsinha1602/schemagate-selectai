@@ -1,7 +1,8 @@
 # schemagate for Oracle Select AI
 
 Select AI keeps writing the SQL. For each question, schemagate gives it the tables, joins and stored values that question needs.
-One form installs it in your own OCI tenancy. Destroy removes it and puts your Select AI profile back as it was.
+schemagate runs as an **OCI Function** in your own tenancy. Select AI calls that function for every question, through the profile's semantic_source.
+One OCI Resource Manager form installs the function and plugs it into your profile. Destroy removes it and puts your Select AI profile back as it was.
 
 
 **Download:** [schemagate_oci_stack.zip](https://github.com/ashishsinha1602/schemagate-selectai/releases/latest/download/schemagate_oci_stack.zip) (latest release)
