@@ -1,0 +1,21 @@
+schemagate for Oracle Select AI
+Copyright (c) 2026 Ashish Sinha, schemagate (Xdott, Inc.). All rights reserved.
+
+This repository, its releases and the installer schemagate_oci_stack.zip are proprietary software.
+
+You may download the installer and use it, unmodified, to install and run schemagate in your own
+Oracle Cloud tenancy, for evaluation or under a written agreement with us.
+
+You may not copy, modify, redistribute, sublicense or sell it, in whole or in part. You may not
+decompile, disassemble or reverse engineer it, or the schemagate-select package it installs,
+except as the law allows despite this limitation.
+
+No licence to any patent is granted. schemagate is patent pending: US application 64/183,987.
+
+schemagate-select, the compiled package the installer downloads from PyPI, is covered by the
+licence included in that package.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT
+SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.
+
+Questions or licensing: support@schemagate.app

@@ -72,4 +72,6 @@ user are deleted. Then delete the stack.
 
 ## Licence
 
-Copyright (c) 2026 schemagate.app. All rights reserved. The packages it installs are compiled and are not open source.
+Copyright (c) 2026 Ashish Sinha, schemagate (Xdott, Inc.). All rights reserved. Proprietary: see [LICENSE](LICENSE). You may install and run it unmodified in your own Oracle Cloud tenancy; you may not copy, modify, redistribute or reverse engineer it. The packages it installs are compiled and are not open source.
+
+Patent pending: US application 64/183,987.
