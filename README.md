@@ -9,14 +9,18 @@ One OCI Resource Manager form installs the function and plugs it into your profi
 
 ## What you need
 - An Autonomous Database, 23ai or 26ai, and the password of its ADMIN user
-- A Select AI profile that already works, for example SALES_AI
+- A Select AI profile, for example SALES_AI. None yet? The form makes one for you (step 3)
 - An OCI user who may create functions, networks, buckets and policies in the compartment
 
 
 ## Install (about 5 minutes)
 1. OCI console:  Developer Services > Resource Manager > Stacks > Create stack
 2. Choose "My configuration", then ".zip file", and upload schemagate_oci_stack.zip
-3. Next. Fill in four fields: the compartment, the database, the ADMIN password, the name of your Select AI profile
+3. Next. Fill in four fields: the compartment, the database, the ADMIN password, and the Select AI profile:
+   - **Have a profile:** type its name, for example SALES_AI.
+   - **No profile yet:** type a new name, and under "Only if you have no Select AI profile yet" the schemas it may read
+     (for example SH, HR) and, if not ADMIN, the database user who will ask the questions. The profile is made for you
+     with OCI Generative AI and the database's own OCI identity: no API key.
 4. Next, tick "Run apply", Create
 5. When the job says SUCCEEDED, ask questions as the user who owns the profile:
 
@@ -60,8 +64,8 @@ question, change its words, or use DBMS_CLOUD_AI.GENERATE as above, which asks e
 
 
 ## Remove
-On the stack's page: Destroy. Your profile gets its own settings back; the function, network, bucket, policy and database
-user are deleted. Then delete the stack.
+On the stack's page: Destroy. Your profile gets its own settings back (a profile the form made is deleted); the function,
+network, bucket, policy and database user are deleted. Then delete the stack.
 
 
 ## If something does not work
