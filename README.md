@@ -5,7 +5,7 @@ schemagate runs as an **OCI Function** in your own tenancy. Select AI calls that
 One OCI Resource Manager form installs the function and plugs it into your profile. Destroy removes it and puts your Select AI profile back as it was.
 
 
-**Download:** [schemagate_oci_stack.zip](https://github.com/ashishsinha1602/schemagate-selectai/releases/latest/download/schemagate_oci_stack.zip) (latest release)
+**Download:** [schemagate_oci_stack.zip](https://schemagate.app/oracle/download) (latest version)
 
 ## What you need
 - An Autonomous Database, 23ai or 26ai, and the password of its ADMIN user
