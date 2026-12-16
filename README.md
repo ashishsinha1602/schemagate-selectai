@@ -41,10 +41,12 @@ SELECT DBMS_CLOUD_AI.GENERATE(prompt       => 'how many orders were shipped late
 Follow-up questions work with Select AI's own conversations (DBMS_CLOUD_AI.CREATE_CONVERSATION, SET_CONVERSATION_ID).
 
 
-## Compare with Select AI alone
-Your profile as it was is kept as <profile>_ORIGINAL, for example SALES_AI_ORIGINAL.
-Ask the same question with both profile names and compare the SQL.
-Important: the database reuses the SQL of a SELECT AI statement it has seen before, also after SET_PROFILE, in a new session
+## The _ORIGINAL profile
+`<profile>_ORIGINAL`, for example SALES_AI_ORIGINAL, keeps your profile's own settings so Destroy can put them back. It also uses schemagate, so don't use it to compare.
+
+
+## Asking the same question again
+The database reuses the SQL of a SELECT AI statement it has seen before, also after SET_PROFILE, in a new session
 and in a new conversation. Nothing is asked then, and a follow-up is answered with the old conversation's SQL. To repeat a
 question, change its words, or use DBMS_CLOUD_AI.GENERATE as above, which asks every time.
 
